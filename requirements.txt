@@ -2,7 +2,7 @@ fastapi
 uvicorn
 pandas
 numpy
-# Misma versión de scikit-learn con la que generaste ad_model.pkl (compruébala con: pip show scikit-learn)
+# Misma version de scikit-learn con la que generaste ad_model.pkl (compruebala con: pip show scikit-learn)
 scikit-learn==1.9.1
 psycopg[binary]
 python-dotenv
